@@ -1,0 +1,10 @@
+{
+  "servers": [
+    {
+      "name": "Turan RP",
+      "description": "Kazakhstan RolePlay",
+      "ip": "127.0.0.1",
+      "port": 22003
+    }
+  ]
+}
